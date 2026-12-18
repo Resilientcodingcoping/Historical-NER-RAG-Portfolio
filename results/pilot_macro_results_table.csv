@@ -1,0 +1,5 @@
+Method,macro_precision,macro_recall,macro_f1
+Naive RAG,0.925,0.986,0.947
+Zero-shot,0.876,0.903,0.876
+Structured,0.888,0.84,0.85
+spaCy,0.878,0.774,0.799

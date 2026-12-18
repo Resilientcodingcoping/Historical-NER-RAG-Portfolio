@@ -1,0 +1,136 @@
+{
+  "description": "Fictional German-language demonstration data. Created for this public portfolio adaptation; not used in the bachelor thesis.",
+  "pilot": [
+    {
+      "id": 1,
+      "text": "Dr. Mira Linden eröffnete die Sitzung und Tobias Falk erläuterte den Entwurf.",
+      "entities": [
+        {
+          "text": "Linden, Mira",
+          "type": "PER"
+        },
+        {
+          "text": "Falk, Tobias",
+          "type": "PER"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Nora Winter übergab Emil Seidel am Morgen einen Brief.",
+      "entities": [
+        {
+          "text": "Winter, Nora",
+          "type": "PER"
+        },
+        {
+          "text": "Seidel, Emil",
+          "type": "PER"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Linden und Falk besprachen den Bericht im Rathaus.",
+      "entities": [
+        {
+          "text": "Linden, Mira",
+          "type": "PER"
+        },
+        {
+          "text": "Falk, Tobias",
+          "type": "PER"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Im Winter reiste Nora Winter zur Versammlung.",
+      "entities": [
+        {
+          "text": "Winter, Nora",
+          "type": "PER"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Herr Seidel bat Mira Linden um eine kurze Stellungnahme.",
+      "entities": [
+        {
+          "text": "Seidel, Emil",
+          "type": "PER"
+        },
+        {
+          "text": "Linden, Mira",
+          "type": "PER"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Tobias Falk und Nora Winter trafen sich in der Bibliothek.",
+      "entities": [
+        {
+          "text": "Falk, Tobias",
+          "type": "PER"
+        },
+        {
+          "text": "Winter, Nora",
+          "type": "PER"
+        }
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": 7,
+      "text": "Im Winter wurde die Sitzung wegen des Schnees verschoben.",
+      "entities": []
+    },
+    {
+      "id": 8,
+      "text": "Die Bibliothek öffnet am Montag um neun Uhr.",
+      "entities": []
+    },
+    {
+      "id": 9,
+      "text": "Ein Falke flog über das Tal, während die Sonne unterging.",
+      "entities": []
+    }
+  ],
+  "lexicon": [
+    {
+      "name": "Linden, Mira",
+      "variants": [
+        "Mira Linden",
+        "Linden"
+      ],
+      "description": "Fiktive Vorsitzende eines Ausschusses."
+    },
+    {
+      "name": "Falk, Tobias",
+      "variants": [
+        "Tobias Falk",
+        "Falk"
+      ],
+      "description": "Fiktiver Verfasser eines Entwurfs."
+    },
+    {
+      "name": "Winter, Nora",
+      "variants": [
+        "Nora Winter",
+        "Winter"
+      ],
+      "description": "Fiktive Teilnehmerin an einer Versammlung."
+    },
+    {
+      "name": "Seidel, Emil",
+      "variants": [
+        "Emil Seidel",
+        "Seidel"
+      ],
+      "description": "Fiktiver Korrespondenzpartner."
+    }
+  ]
+}

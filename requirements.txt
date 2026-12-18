@@ -1,0 +1,9 @@
+# Python 3.12 recommended (as in the thesis environment).
+# spaCy, OpenAI and NumPy versions recorded in the submitted notebook.
+spacy==3.8.14
+openai==2.32.0
+numpy==1.26.4
+# Compatible ranges; the original versions were not recorded.
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+jupyterlab>=4,<5

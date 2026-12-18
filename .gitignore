@@ -1,0 +1,16 @@
+# Secrets and local environments
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+local_outputs/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/

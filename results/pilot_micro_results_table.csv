@@ -1,0 +1,5 @@
+Method,tp,fp,fn,precision,recall,f1
+Naive RAG,70,8,1,0.897,0.986,0.94
+Zero-shot,64,12,7,0.842,0.901,0.871
+Structured,60,10,11,0.857,0.845,0.851
+spaCy,55,11,16,0.833,0.775,0.803

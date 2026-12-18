@@ -1,0 +1,5 @@
+Method,negative_accuracy,avg_false_positives
+Naive RAG,1.0,0.0
+Zero-shot,1.0,0.0
+Structured,1.0,0.0
+spaCy,0.833,0.167
